@@ -1,1 +1,1 @@
-Welcome to the Algoritimosbasicosc- wiki!
+Olá 😎 , meu nome é Adilson Manuel 
